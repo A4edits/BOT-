@@ -108,7 +108,7 @@ The pairing website and the bot source code are separate project components: thi
 ### Install
 
 ~~~bash
-git clone https://github.com/Benfeitech/FEI-XMD.git
+git clone https://github.com/A4edits/BOT-.git
 cd FEI-XMD
 npm install
 ~~~
