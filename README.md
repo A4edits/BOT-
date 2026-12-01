@@ -109,7 +109,7 @@ The pairing website and the bot source code are separate project components: thi
 
 ~~~bash
 git clone https://github.com/A4edits/BOT-.git
-cd FEI-XMD
+cd BOT-
 npm install
 ~~~
 
